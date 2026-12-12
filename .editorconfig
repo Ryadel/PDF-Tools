@@ -1,0 +1,6 @@
+root = true
+
+# LF everywhere, as .gitattributes sets (* text=auto eol=lf).
+[*]
+end_of_line = lf
+charset = utf-8
